@@ -123,6 +123,7 @@ ExternalProject_Add(ffmpeg
         --enable-decoder=msmpeg*
         --enable-decoder=mjpeg*
         --enable-decoder=wmv*
+        --enable-decoder=vc1*
 
         --enable-decoder=aac*
         --enable-decoder=ac3
@@ -149,6 +150,8 @@ ExternalProject_Add(ffmpeg
         --enable-decoder=pcm*
         --enable-decoder=dsd*
         --enable-decoder=dca
+        --enable-decoder=truehd
+        --enable-decoder=mlp
 
         --enable-decoder=ssa
         --enable-decoder=ass
@@ -156,6 +159,7 @@ ExternalProject_Add(ffmpeg
         --enable-decoder=dvdsub
         --enable-decoder=pgssub
         --enable-decoder=xsub
+        --enable-decoder=ccaption
         --enable-decoder=srt
         --enable-decoder=stl
         --enable-decoder=subrip
@@ -251,6 +255,8 @@ ExternalProject_Add(ffmpeg
         --enable-parser=tak
         --enable-parser=vorbis
         --enable-parser=dca
+        --enable-parser=mlp
+        --enable-parser=vc1
 
         --enable-filter=overlay
         --enable-filter=equalizer
